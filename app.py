@@ -32,7 +32,7 @@ def run_chat(selected_model, input_text, chat_history):
     chat_history.append(("You", input_text))
 
     messages = [
-        {"role": "system", "content": ""},
+        # {"role": "system", "content": ""},
         {"role": "user", "content": input_text}
     ]
 
